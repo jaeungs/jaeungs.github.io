@@ -27,7 +27,8 @@ I know how you feel now. You may call me "Jay" instead of "Jaeung (재웅)", whi
   * Served in the Republic of Korea Army between 2011 and 2013
 
 ### 🔔 Recent Updates
+* (Dec 31, 2026) My working paper, "From Netflix to Neighborhood: Local and Cultural Spillovers of a Global SVOD Platform" (Yejin Yu, Jaeung Sim, Daegon Cho, and Kyungmin Choi) is now available at [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7889801). 
 * (Dec 16--18, 2026) I am going to attend **WISE 2026** in Lisbon, Portugal! My coauthor, **Francis Joseph Costello** (Nova School of Business and Economics), will present "From Code to Compensation: Generative AI Adoption and Developer Careers" (Francis Joseph Costello and Jaeung Sim) in the second session on Day 2 (Dec 18, 2026).
 * (Nov 21--23, 2026) My Ph.D. student coauthor, **Jingran Xu** (UConn), will present "Cultivating AI Literacy of K-12 Students: A Randomized Field Experiment" (Jingran Xu and Jaeung Sim) in an invited session on Day 2 (Nov 22, 2026) of 2026 DSI Annual Conference.
 * (Oct 31--Nov 1, 2026) I am going to attend **CIST 2026** in San Francisco, CA! My Ph.D. student coauthor, **Chenghang Wang** (UConn), will present "Regulating Dark Patterns: Evidence from Subscription-Enabled E-Commerce Platforms" (Chenghang Wang, Jaeung Sim, and Hyeokkoo Eric Kwon) in the first session on Day 1 (Oct 31, 2026).
-* (Sep 30, 2026) My working paper, "Catchy or Sketchy? How Thumbnail-Title Congruence Shapes Curiosity and Video Viewership" (Eunsol Cho, Jaeung Sim, Daegon Cho, and Jiyong Eom) is now available at [SSRN]([https://www.business.uconn.edu/person/jaeung-sim/](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7543822)). 
+* (Sep 30, 2026) My working paper, "Catchy or Sketchy? How Thumbnail-Title Congruence Shapes Curiosity and Video Viewership" (Eunsol Cho, Jaeung Sim, Daegon Cho, and Jiyong Eom) is now available at [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7543822). 
